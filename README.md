@@ -1,5 +1,5 @@
 # CSE6214 Assignment
-A second-hand book e-commerce site written in Django for this stupid assignment.
+A second-hand book e-commerce site written in Django for the Software Engineering Fundamentals course (CSE6214).
 
 > [!IMPORTANT]  
 > **Read and understand all instructions in this README before proceeding with development.**
@@ -9,7 +9,7 @@ A second-hand book e-commerce site written in Django for this stupid assignment.
 
 2. Clone your fork.
 
-3. Launch PyCharm and open the project folder. It should prompt to create a virtual environment and install dependencies automatically. If it doesn't, you *somehow* fucked up already.
+3. Launch PyCharm and open the project folder. It should prompt to create a virtual environment and install dependencies automatically. If it doesn't, install them from `requirements.txt`.
 
 4. Open your PyCharm settings, and navigate to _"Tools > Actions on Save"_. From here, ensure _"Reformat code"_, _"Optimize imports"_, and _"Run Black"_ are checked.
 
